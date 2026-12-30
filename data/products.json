@@ -3051,7 +3051,10 @@
     ],
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피쳐",
-    "keywords": [],
+    "keywords": [
+      "2027 뉴이어",
+      "뉴이어"
+    ],
     "enabled": true,
     "order": 145
   }
