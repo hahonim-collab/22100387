@@ -3035,5 +3035,24 @@
     "keywords": [],
     "enabled": true,
     "order": 144
+  },
+  {
+    "id": "prd-1798674946863",
+    "category": "베이스",
+    "name": "라이스 라떼 베이스",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798674914616-c762n",
+        "label": "제조 후",
+        "type": "hour",
+        "value": 24
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "믹싱피쳐",
+    "keywords": [],
+    "enabled": true,
+    "order": 145
   }
 ]
