@@ -3209,5 +3209,32 @@
     ],
     "enabled": true,
     "order": 152
+  },
+  {
+    "id": "prd-1798675726804",
+    "category": "소스",
+    "name": "흑임자 약콩 소스",
+    "storage": "소분 후 실온/원팩 냉장",
+    "rules": [
+      {
+        "id": "rule-1798675644840-c241m",
+        "label": "소분 후",
+        "type": "day",
+        "value": 2
+      },
+      {
+        "id": "rule-1798675677102-eln6f",
+        "label": "개봉 후(원팩)",
+        "type": "day",
+        "value": 7
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "드리즐통 소분\n원팩 내품 수기기입/냉장보관",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 153
   }
 ]
