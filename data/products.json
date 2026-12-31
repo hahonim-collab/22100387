@@ -3287,20 +3287,20 @@
     "order": 155
   },
   {
-    "id": "prd-1798760890166",
+    "id": "prd-1798760992196",
     "category": "티",
     "name": "캐모마일 티 베이스",
     "storage": "실온",
     "rules": [
       {
-        "id": "rule-1798760813533-vqmc1",
+        "id": "rule-1798760955815-2nx6z",
         "label": "제조 후",
         "type": "hour",
         "value": 12
       }
     ],
     "tag": "숫자 Tag + Price Tag",
-    "note": "티 디스펜서or워터피처",
+    "note": "티디스펜서or워터피처",
     "keywords": [],
     "enabled": true,
     "order": 156
