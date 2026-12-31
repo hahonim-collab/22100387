@@ -1005,7 +1005,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "DID, 1TS, 마감시 반드시 냉장보관",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 49
   },
   {
@@ -1025,7 +1025,7 @@
     "tag": "",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 50
   },
   {
@@ -1165,7 +1165,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "DID,1TS / 개봉 후 잔량 냉장보관",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 56
   },
   {
@@ -1369,7 +1369,7 @@
       }
     ],
     "tag": "냉장고 예시문구 부착대체-개봉 후 다음 날까지 사용합니다.",
-    "note": "D-2까지 사용 후 폐기",
+    "note": "D-1까지 사용 후 폐기",
     "keywords": [],
     "enabled": true,
     "order": 66
@@ -1555,7 +1555,7 @@
     "tag": "소분 후 숫자 Tag + Price Tag / 개봉 후 수기기입 또는 Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 74
   },
   {
@@ -1876,7 +1876,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 89
   },
   {
@@ -1895,7 +1895,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 90
   },
   {
@@ -2359,7 +2359,7 @@
     "keywords": [
       "더블블랙티베이스"
     ],
-    "enabled": true,
+    "enabled": false,
     "order": 112
   },
   {
@@ -2489,7 +2489,7 @@
       "쫀득펄토핑",
       "쫀득펄 토핑"
     ],
-    "enabled": true,
+    "enabled": false,
     "order": 118
   },
   {
@@ -2514,7 +2514,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 119
   },
   {
@@ -2539,7 +2539,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "파우더 쉐이커(매쉬망)",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 120
   },
   {
@@ -2558,7 +2558,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱 피처",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 121
   },
   {
@@ -2577,7 +2577,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "원형 쉐이커 보틀",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 122
   },
   {
@@ -2602,7 +2602,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "DID or 원팩",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 123
   },
   {
@@ -2621,7 +2621,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "원형 쉐이커 보틀",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 124
   },
   {
@@ -2659,7 +2659,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 126
   },
   {
@@ -2678,7 +2678,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피처",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 127
   },
   {
@@ -2703,7 +2703,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "소분 후 냉장 당일, did, 2ts",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 128
   },
   {
@@ -2722,7 +2722,7 @@
     "tag": "",
     "note": "전량 소분/토핑용 쉐이커",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 129
   },
   {
@@ -2747,7 +2747,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "원팩 내품 수기기입 가능&실온 보관",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 130
   },
   {
@@ -2766,7 +2766,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피처",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 131
   },
   {
@@ -2791,7 +2791,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "토핑용 쉐이커",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 132
   },
   {
@@ -2810,7 +2810,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피처\n반배합 제조 가능",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 133
   },
   {
@@ -2829,7 +2829,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 134
   },
   {
@@ -2848,7 +2848,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "DID, 5ts, 전량 소분",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 135
   },
   {
@@ -2867,7 +2867,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피처",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 136
   },
   {
@@ -2911,7 +2911,7 @@
     "tag": "숫자 Tag + Price Tag",
     "note": "믹싱피처",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 138
   },
   {
@@ -2933,7 +2933,7 @@
       "캐모마일유스베리티",
       "캐모마일 유스베리 티"
     ],
-    "enabled": true,
+    "enabled": false,
     "order": 139
   },
   {
@@ -2954,7 +2954,7 @@
     "keywords": [
       "히비스커스티"
     ],
-    "enabled": true,
+    "enabled": false,
     "order": 140
   },
   {
@@ -2975,7 +2975,7 @@
     "keywords": [
       "로즈마리"
     ],
-    "enabled": true,
+    "enabled": false,
     "order": 141
   },
   {
@@ -3014,7 +3014,7 @@
     "tag": "",
     "note": "원팩, 집게\n매장 상황에 따라 DID 소분 가능, Price Tag(개봉일~만료일) 부착.원팩 반드시 보관.",
     "keywords": [],
-    "enabled": true,
+    "enabled": false,
     "order": 143
   },
   {
