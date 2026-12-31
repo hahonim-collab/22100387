@@ -3119,5 +3119,32 @@
     "keywords": [],
     "enabled": true,
     "order": 148
+  },
+  {
+    "id": "prd-1798675421216",
+    "category": "토핑",
+    "name": "라이스 토핑",
+    "storage": "실온",
+    "rules": [
+      {
+        "id": "rule-1798675361616-p5rga",
+        "label": "소분 후",
+        "type": "day",
+        "value": 7
+      },
+      {
+        "id": "rule-1798675389983-jglhf",
+        "label": "개봉 후(원팩)",
+        "type": "month",
+        "value": 3
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "토핑용 쉐이커",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 149
   }
 ]
