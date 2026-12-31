@@ -3188,5 +3188,26 @@
     ],
     "enabled": true,
     "order": 151
+  },
+  {
+    "id": "prd-1798675615260",
+    "category": "베이스",
+    "name": "블랙 베이스",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798675590294-eb5u4",
+        "label": "제조 후",
+        "type": "hour",
+        "value": 24
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "믹싱피쳐",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 152
   }
 ]
