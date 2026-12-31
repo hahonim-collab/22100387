@@ -3100,5 +3100,24 @@
     ],
     "enabled": true,
     "order": 147
+  },
+  {
+    "id": "prd-1798675358939",
+    "category": "폼",
+    "name": "라이스 폼",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798675333441-u8lkh",
+        "label": "제조 후",
+        "type": "hour",
+        "value": 24
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "믹싱피쳐",
+    "keywords": [],
+    "enabled": true,
+    "order": 148
   }
 ]
