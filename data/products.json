@@ -3058,5 +3058,26 @@
     ],
     "enabled": true,
     "order": 145
+  },
+  {
+    "id": "prd-1798675294981",
+    "category": "소스",
+    "name": "누룽지 소스",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798675256450-47slq",
+        "label": "개봉 후(원팩)",
+        "type": "day",
+        "value": 7
+      }
+    ],
+    "tag": "수기기입 or 숫자 Tag",
+    "note": "",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 146
   }
 ]
