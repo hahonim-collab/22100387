@@ -3079,5 +3079,26 @@
     ],
     "enabled": true,
     "order": 146
+  },
+  {
+    "id": "prd-1798675329794",
+    "category": "파우더",
+    "name": "누룽지 파우더",
+    "storage": "실온",
+    "rules": [
+      {
+        "id": "rule-1798675303565-ontff",
+        "label": "개봉 후(원팩)",
+        "type": "month",
+        "value": 3
+      }
+    ],
+    "tag": "수기기입 or 숫자 Tag",
+    "note": "",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 147
   }
 ]
