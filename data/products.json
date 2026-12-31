@@ -3183,7 +3183,9 @@
     ],
     "tag": "숫자 Tag + Price Tag",
     "note": "",
-    "keywords": [],
+    "keywords": [
+      "뉴이어"
+    ],
     "enabled": true,
     "order": 151
   }
