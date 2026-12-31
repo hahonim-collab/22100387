@@ -3236,5 +3236,32 @@
     ],
     "enabled": true,
     "order": 153
+  },
+  {
+    "id": "prd-1798675825754",
+    "category": "토핑",
+    "name": "카다이프 토핑",
+    "storage": "실온",
+    "rules": [
+      {
+        "id": "rule-1798675763980-pn22s",
+        "label": "소분 후",
+        "type": "day",
+        "value": 7
+      },
+      {
+        "id": "rule-1798675803909-i6n18",
+        "label": "개봉 후(원팩)",
+        "type": "month",
+        "value": 3
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "DID, 2ts",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 154
   }
 ]
