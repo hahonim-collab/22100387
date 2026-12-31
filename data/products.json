@@ -3167,5 +3167,24 @@
     ],
     "enabled": true,
     "order": 150
+  },
+  {
+    "id": "prd-1798675548953",
+    "category": "베이스",
+    "name": "골든 오렌지 베이스",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798675528413-aixje",
+        "label": "개봉 후(원팩)",
+        "type": "day",
+        "value": 7
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "",
+    "keywords": [],
+    "enabled": true,
+    "order": 151
   }
 ]
