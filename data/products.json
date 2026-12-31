@@ -3016,5 +3016,26 @@
     "keywords": [],
     "enabled": true,
     "order": 143
+  },
+  {
+    "id": "prd-1798675212398",
+    "category": "폼",
+    "name": "에스프레소 크림",
+    "storage": "냉장",
+    "rules": [
+      {
+        "id": "rule-1798675184763-zmni9",
+        "label": "제조 후",
+        "type": "hour",
+        "value": 24
+      }
+    ],
+    "tag": "숫자 Tag + Price Tag",
+    "note": "믹싱피쳐",
+    "keywords": [
+      "뉴이어"
+    ],
+    "enabled": true,
+    "order": 144
   }
 ]
